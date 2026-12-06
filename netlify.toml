@@ -1,0 +1,14 @@
+[build]
+  # This repository keeps the web app in a subdirectory.
+  base = "cabme-ng"
+  publish = "."
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[redirects]]
+  from = "/api/ride-requests"
+  to = "/.netlify/functions/ride-requests"
+  status = 200
+  force = true

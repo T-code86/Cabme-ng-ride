@@ -1,27 +1,27 @@
 # Cabme.ng ride project
 
-A responsive Cabme.ng landing page and ride-request starter built on the existing project. It includes a mobile-friendly service site, an accessible ride-request dialog, and a Vercel serverless endpoint that can save requests to Supabase.
+Responsive Cabme.ng website with a ride-request form, deployed as a Netlify site with a Netlify Function that writes ride requests to Supabase.
 
-## Run locally
+## Deploy on Netlify
 
-The site is static HTML/CSS/JavaScript with no build step. From this directory, serve it with any local static server. For example, with Node installed:
+1. Push this repository to GitHub and import it in Netlify.
+2. In Netlify site settings, set the production branch to `main`. The root `netlify.toml` sets the app base directory to `cabme-ng`, publishes the static site, configures the function directory, and routes `/api/ride-requests` to the function.
+3. Trigger a deploy. No frontend build command or framework preset is required.
+4. Add the Supabase environment variables in **Site configuration → Environment variables** (or **Project configuration → Environment variables** in the current Netlify UI):
+   - `SUPABASE_URL` — the project URL from Supabase Project Settings → API.
+   - `SUPABASE_SERVICE_ROLE_KEY` — the service-role/secret key from Supabase Project Settings → API. Keep it secret; never add it to HTML, browser JavaScript, Git, or a public variable.
+   Make them available to the Functions runtime, then redeploy after setting or changing them.
+5. Run the SQL below in the Supabase SQL Editor.
+6. Test the public site, then submit a ride request. A successful request returns HTTP 201 and creates a `pending` row in `public.ride_requests`.
 
-```sh
-npx serve .
-```
+## Supabase setup
 
-The booking endpoint needs a serverless environment, so ride requests will not save when the site is served as plain static files.
+Run [`supabase/schema.sql`](supabase/schema.sql) in the Supabase SQL Editor. The table has row-level security enabled and does not grant browser clients access. The Netlify Function uses the server-only service role key to insert requests. Never expose that key to the browser or commit it to this repository.
 
-## Enable ride-request storage
+## Local preview
 
-1. Create a Supabase project.
-2. In its SQL editor, run [`supabase/schema.sql`](supabase/schema.sql).
-3. Deploy this directory as the Vercel project root so `api/ride-requests.js` is available at `/api/ride-requests`.
-4. Add `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` as Vercel environment variables for the deployment. Keep the service-role key secret; never put it in browser code or commit it to Git.
-5. Redeploy, then submit a test request and verify it appears in the `ride_requests` table.
+From `cabme-ng`, serve the static files with a local web server. The booking endpoint requires Netlify Functions and Supabase; use `netlify dev` with the Netlify CLI and local environment variables to test the complete flow. Do not commit a local `.env` file.
 
-The API validates the request and only accepts ride requests. It does not assign a driver, calculate a fare, process payments, or confirm a booking. The site explicitly tells riders that the team must follow up. Contact links remain available if the backend has not been configured.
+## Scope and launch checklist
 
-## Before launch
-
-Configure abuse/rate limiting and monitoring for the public booking endpoint, set up a privacy notice and retention policy for phone numbers and trip locations, verify the live operating area and contact details, and test the booking flow on the deployed domain. Do not treat a submitted request as a confirmed ride.
+This is a ride-request intake site, not a complete dispatch platform. It does not assign drivers, calculate fares, process payments, or confirm rides; the team must contact the rider. Before public launch, configure rate limiting/abuse monitoring, add an appropriate privacy notice and data retention policy, verify contact and service-area details, and test the deployed form. If the function returns 503, check that both Netlify variables are configured for Functions and redeploy. If it returns 502, verify the Supabase project URL, key, and schema.
