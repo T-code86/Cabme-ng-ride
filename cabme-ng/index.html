@@ -1,95 +1,108 @@
+<!doctype html>
 <html lang="en">
-   <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="style.css">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-        <!-- Font Awesome CDN -->
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-        <title>cabme landing page</title>
-    </head>
-    <body>
-        <div class="top-bar">
-            <span class="top-item"><i class="fa fa-phone-alt"></i>0813 109 0386</span>
-            <span class="top-item"><i class="fa fa-envelope"></i>info@cabme.ng</span>
-            <span class="top-item"><i class="fa fa-map-marker-alt"></i>Awka, Anambra</span>
-            <div class="social">Follow us: 
-                <a href="https://www.facebook.com" class="sociallink" target="_blank"><i class="fab fa-facebook-f"></i></a>
-                <a href="https://www.twitter.com" class="sociallink" target="_blank"><i class="fab fa-twitter"></i></a>
-                <a href="https://www.google.com" class="sociallink" target="_blank"><i class="fab fa-instagram"></i></a>
-                <a href="https://www.instagram.com" class="sociallink" target="_blank"><i class="fab fa-linkedin"></i></a>
-            </div>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a2b">
+  <meta name="description" content="Book a comfortable ride with Cabme.ng. Safe, reliable rides and delivery services in Awka and across Nigeria.">
+  <title>Cabme.ng — Move with confidence</title>
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="announcement">
+    <div class="container announcement-inner">
+      <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Proudly moving people across Nigeria</span>
+      <div class="announcement-links"><a href="tel:+2348131090386"><i class="fa-solid fa-phone" aria-hidden="true"></i> 0813 109 0386</a><a href="mailto:info@cabme.ng"><i class="fa-regular fa-envelope" aria-hidden="true"></i> info@cabme.ng</a></div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Cabme.ng home">
+        <img src="favicon.png" alt="" width="48" height="48">
+        <span class="brand-copy"><strong>cabme<span>.ng</span></strong><small>Safe. Fast. Affordable.</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#services">Our services</a>
+        <a class="nav-link" href="#how-it-works">How it works</a>
+        <a class="nav-link" href="#safety">Safety</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <button class="button button-primary nav-book" type="button" data-open-booking><i class="fa-solid fa-car-side" aria-hidden="true"></i> Book a ride</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> YOUR CITY. YOUR RIDE.</span>
+          <h1>Good journeys<br>start with <span>Cabme.</span></h1>
+          <p class="hero-lede">Get where you need to be with dependable rides and delivery, made for the way Nigeria moves.</p>
+          <div class="hero-actions">
+            <button class="button button-primary button-large" type="button" data-open-booking>Book your ride <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+            <a class="button button-outline button-large" href="#how-it-works"><i class="fa-regular fa-circle-play" aria-hidden="true"></i> How it works</a>
+          </div>
+          <div class="trust-row"><div class="trust-avatars" aria-hidden="true"><span> C </span><span> A </span><span> N </span></div><p><strong>Here for your everyday journeys</strong><br><span>Friendly service, from pickup to drop-off.</span></p></div>
         </div>
-            <header class="header">
-                    <div class="logo">
-                        <img src="favicon.png" alt="favicon"width="60px"height="60px">
-                            <div class="text-area">
-                                <h1>cabme.ng</h1>
-                                <p>safe, fast, affordable</p>
-                            </div>    
-                    </div>
-                        <nav class="navlink">
-                            <a href="#home">Home</a>
-                                <div class="dropdown">
-                                    <a href="#" class="dropbtn">Company<i class="fas fa-chevron-down"></i></a>
-                                        <div class="dropdown-menu">
-                                            <a href="#"><i class="fas fa-info-circle"></i>About Us</a>
-                                            <a href="#"><i class="fas fa-shield-alt"></i>Safety</a>
-                                            <a href="#"><i class="fas fa-briefcase"></i>Career</a>
-                                        </div>
-                                </div>
-                            <a href="#">Services</a>
-                            <a href="#">Become Driver</a>
-                            <a href="#">Help Center</a>
-                            <a href="#">Contact</a>
-                        </nav>
-                    <button class="icon-btn"><i class="fa fa-taxi"></i>Book Ride</button>
-            </header>
-                <main class="main">
-                    <div class="main-container">
-                        <div class="car-bg"></div>
-                        <h1>Book Your Ride AnyWhere <br>In Nigeria</h1>
-                        <h3>Safe, Fast & affordable <br> Transportation</h3>
-                        <p>Experience the best taxi and delivery services in Nigeria. <br>
-                        Book rides,send packages,and travel with confidence.</p>
-                        <div class="button">
-                            <button class="btn-first">
-                                <i class="fas fa-mobile-alt"></i><span class="btn-text">Book A Ride</span>
-                            </button>
-                            <button class="btn-second">
-                                <i class="fas fa-user-tie"></i><span class="btn-text">Become a Driver</span>
-                            </button>
-                        </div>
-                            <div class="features-list">
-                                <div class="feature-item">
-                                    <i class="fas fa-check-circle"></i>
-                                    <span>Safe & Secure</span>
-                                </div>
-                                <div class="feature-item">
-                                    <i class="fas fa-check-circle"></i>
-                                    <span> 24/7 Available</span>
-                                </div>    
-                                    <div class="feature-item">
-                                        <i class="fas fa-check-circle"></i>
-                                        <span>Affordable Rates</span>
-                                    </div>
-                                        <div class="feature-item">
-                                            <i class="fas fa-check-circle"></i>
-                                            <span>Track Your Ride</span>
-                                        </div>
-                            </div>
-                    </div>      
-                </main>
-                    <div class="img-container">
-                        <img src="car-home.png" alt="car-image">
-                    </div>
-                      <div class="hero">
-                          <h1>Comprehesive Transportation Solutions</h1>
-                          <p>Discover our range of reliable and affordable transportation and delivery Services <br> across Nigeria</p>
-                      
-                    </div>
-               
-    </body>
+        <div class="hero-art" aria-label="Cabme ride booking preview">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-label label-top"><span class="label-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span><span><small>PICKUP</small><strong>Right where you are</strong></span></div>
+          <img class="hero-car" src="car-home.png" alt="A car ready for your next Cabme journey">
+          <div class="art-label label-bottom"><span class="online-dot"></span><span><strong>Your next ride awaits</strong><small>Safe journeys start here</small></span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></div>
+          <div class="art-sparkle sparkle-one" aria-hidden="true">✦</div><div class="art-sparkle sparkle-two" aria-hidden="true">✳</div>
+        </div>
+      </div>
+      <div class="container hero-foot"><span><i class="fa-solid fa-shield-heart" aria-hidden="true"></i> Your safety comes first</span><span><i class="fa-regular fa-clock" aria-hidden="true"></i> Ride when you need us</span><span><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i> Local service, made simple</span></div>
+    </section>
+
+    <section class="services section-pad" id="services">
+      <div class="container">
+        <div class="section-heading"><div><span class="eyebrow eyebrow-dark">HOW CAN WE HELP?</span><h2>One ride. Many ways<br>to get there.</h2></div><p>From a quick trip across town to a delivery that needs to arrive, Cabme is here to make the journey easier.</p></div>
+        <div class="service-grid">
+          <article class="service-card ride-card"><div class="service-icon"><i class="fa-solid fa-car-side" aria-hidden="true"></i></div><span class="card-kicker">GET THERE</span><h3>Everyday rides</h3><p>Book a comfortable ride for work, errands, appointments and everything in between.</p><button class="text-link" type="button" data-open-booking>Plan a ride <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button><div class="card-decoration car-decoration" aria-hidden="true"><i class="fa-solid fa-car-side"></i></div></article>
+          <article class="service-card delivery-card"><div class="service-icon"><i class="fa-solid fa-box" aria-hidden="true"></i></div><span class="card-kicker">SEND SOMETHING</span><h3>Local delivery</h3><p>Get your package moving with a convenient delivery request across town.</p><a class="text-link" href="mailto:info@cabme.ng?subject=Cabme%20delivery%20enquiry">Ask about delivery <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a><div class="card-decoration box-decoration" aria-hidden="true"><i class="fa-solid fa-box-open"></i></div></article>
+          <article class="service-card driver-card"><div class="service-icon"><i class="fa-solid fa-steering-wheel" aria-hidden="true"></i></div><span class="card-kicker">DRIVE WITH US</span><h3>Become a driver</h3><p>Know your city and enjoy driving? Tell us a little about yourself and our team will be in touch.</p><a class="text-link" href="mailto:info@cabme.ng?subject=I%27d%20like%20to%20drive%20with%20Cabme">Talk to our team <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a><div class="card-decoration driver-decoration" aria-hidden="true"><i class="fa-solid fa-key"></i></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-section section-pad" id="how-it-works">
+      <div class="container how-grid">
+        <div class="how-intro"><span class="eyebrow">A FEW SIMPLE STEPS</span><h2>Your ride,<br>without the fuss.</h2><p>Tell us where you’re going and how to reach you. Our team will follow up to confirm your ride details.</p><button class="button button-primary" type="button" data-open-booking>Start a booking <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button></div>
+        <div class="steps-list"><article class="step"><span class="step-number">01</span><div class="step-icon"><i class="fa-solid fa-location-crosshairs" aria-hidden="true"></i></div><div><h3>Choose your journey</h3><p>Share your pickup point, destination and preferred time.</p></div></article><article class="step"><span class="step-number">02</span><div class="step-icon"><i class="fa-solid fa-phone-volume" aria-hidden="true"></i></div><div><h3>We’ll get in touch</h3><p>Our team will contact you to confirm availability and the ride details.</p></div></article><article class="step"><span class="step-number">03</span><div class="step-icon"><i class="fa-solid fa-route" aria-hidden="true"></i></div><div><h3>Enjoy the journey</h3><p>Once confirmed, you’re ready to go. Have a great trip!</p></div></article></div>
+      </div>
+    </section>
+
+    <section class="safety-section section-pad" id="safety"><div class="container safety-panel"><div class="safety-mark"><i class="fa-solid fa-shield-heart" aria-hidden="true"></i></div><div class="safety-copy"><span class="eyebrow eyebrow-dark">A BETTER WAY TO MOVE</span><h2>Every journey deserves care.</h2><p>We believe a good ride starts with feeling looked after. Our team is here to help you arrange your trip and answer your questions.</p></div><a class="button button-dark" href="tel:+2348131090386">Talk to our team <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div></section>
+
+    <section class="contact-cta" id="contact"><div class="container cta-inner"><div><span class="eyebrow">READY WHEN YOU ARE</span><h2>Where will Cabme take you?</h2><p>Make a ride request or talk to our friendly team.</p></div><div class="cta-actions"><button class="button button-light button-large" type="button" data-open-booking>Book a ride <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button><a class="cta-phone" href="tel:+2348131090386"><i class="fa-solid fa-phone" aria-hidden="true"></i> 0813 109 0386</a></div></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><a class="brand brand-footer" href="#home"><img src="favicon.png" alt="" width="44" height="44"><span class="brand-copy"><strong>cabme<span>.ng</span></strong><small>Safe. Fast. Affordable.</small></span></a><p>Making everyday journeys simpler, one ride at a time.</p></div><div class="footer-column"><h2>Explore</h2><a href="#services">Our services</a><a href="#how-it-works">How it works</a><a href="#safety">Safety</a></div><div class="footer-column"><h2>Get in touch</h2><a href="tel:+2348131090386">0813 109 0386</a><a href="mailto:info@cabme.ng">info@cabme.ng</a><span>Awka, Anambra, Nigeria</span></div><div class="footer-column"><h2>Follow along</h2><div class="social-links"><a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></div></div></div><div class="container footer-bottom"><span>© <span id="current-year"></span> Cabme.ng. All rights reserved.</span><span>Serving Awka and beyond.</span></div></footer>
+
+  <dialog class="booking-dialog" id="booking-dialog" aria-labelledby="booking-title">
+    <div class="dialog-head"><div><span class="eyebrow eyebrow-dark">LET’S GET YOU MOVING</span><h2 id="booking-title">Request a ride</h2><p>Share your trip details and our team will call to confirm.</p></div><button class="dialog-close" type="button" aria-label="Close booking form" data-close-booking><i class="fa-solid fa-xmark" aria-hidden="true"></i></button></div>
+    <form id="booking-form" class="booking-form">
+      <label>Pickup location<input name="pickup" autocomplete="street-address" placeholder="e.g. Aroma Junction, Awka" maxlength="160" required></label>
+      <label>Destination<input name="dropoff" placeholder="Where are you heading?" maxlength="160" required></label>
+      <div class="form-row"><label>Ride type<select name="rideType" required><option value="standard">Standard ride</option><option value="comfort">Comfort ride</option></select></label><label>When<input name="pickupAt" type="datetime-local" required></label></div>
+      <label>Phone number<input name="phone" type="tel" autocomplete="tel" placeholder="080… or +234…" maxlength="20" required></label>
+      <label class="honeypot" aria-hidden="true">Leave this field empty<input name="website" tabindex="-1" autocomplete="off"></label>
+      <p class="form-note"><i class="fa-solid fa-lock" aria-hidden="true"></i> Your details are only used to follow up on this ride request.</p>
+      <div class="form-message" id="form-message" role="status" aria-live="polite"></div>
+      <button class="button button-primary submit-button" type="submit"><span>Send ride request</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+      <p class="form-disclaimer">A request is not a confirmed booking. We’ll contact you to confirm availability and details.</p>
+    </form>
+  </dialog>
+</body>
 </html>
